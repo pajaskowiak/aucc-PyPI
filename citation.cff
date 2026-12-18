@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the AUCC paper below and this repository."
+title: "aucc: Area Under the (ROC) Curve for Clustering"
+type: software
+authors:
+  - family-names: Jaskowiak
+    given-names: Pablo Andretta
+version: 1.0.0
+license: BSD-3-Clause
+repository-code: "https://github.com/pajaskowiak/aucc-PyPI"
+url: "https://pypi.org/project/aucc/"
+keywords: [clustering, clustering-validation, roc-auc, aucc]
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Jaskowiak
+      given-names: Pablo A.
+    - family-names: Costa
+      given-names: Ivan G.
+    - family-names: Campello
+      given-names: Ricardo J. G. B.
+  title: "The area under the ROC curve as a measure of clustering quality"
+  journal: "Data Mining and Knowledge Discovery"
+  volume: 36
+  issue: 3
+  start: 1219
+  end: 1245
+  year: 2022
+  doi: "10.1007/s10618-022-00829-0"
