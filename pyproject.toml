@@ -38,8 +38,8 @@ dependencies = [
 test = ["pytest>=7"]
 
 [project.urls]
-Homepage = "https://github.com/pajaskowiak/aucc"
-Source = "https://github.com/pajaskowiak/aucc"
+Homepage = "https://github.com/pajaskowiak/aucc-PyPI"
+Source = "https://github.com/pajaskowiak/aucc-PyPI"
 Paper = "https://doi.org/10.1007/s10618-022-00829-0"
 "R implementation" = "https://github.com/pajaskowiak/clusterConfusion"
 
